@@ -702,6 +702,23 @@
       "image": "cover:typical",
       "imageAlt": "صورة شقة ZONE 1 — امام الجامع والخدمات مباشره",
       "whatsappText": "أهلاً، مهتم بشقة ZONE 1"
+    },
+    {
+      "id": "zone-11-my7236js",
+      "zone": "Zone 11",
+      "topTag": "دور ارضي بجاردن",
+      "title": "بجوار الخدمات و بوابه السويس + سعر مش هيتعوض🔥",
+      "description": "تشطيب الشركه • بحري صريح",
+      "price": "4,450,000",
+      "remaining": "800,000",
+      "installment": "50,000",
+      "paymentSchedule": "كل ٣ شهور",
+      "status": "استلام فوري",
+      "bottomTag": "مالك اوي",
+      "sold": false,
+      "image": "cover:ground",
+      "imageAlt": "صورة شقة Zone 11 — بجوار الخدمات و بوابه السويس + سعر مش هيتعوض🔥",
+      "whatsappText": "أهلاً، مهتم بشقة Zone 11"
     }
   ]
 }
