@@ -545,7 +545,7 @@
       "paymentSchedule": "كل 3 شهور",
       "status": "استلام فوري",
       "bottomTag": "مالك اول",
-      "sold": false,
+      "sold": true,
       "image": "cover:last",
       "imageAlt": "صورة شقة ZONE 9 — بجوار الجامع والخدمات",
       "whatsappText": "اهلا مهتم بشقة زون 9 المتبقي عليها544 الف"
@@ -566,23 +566,6 @@
       "image": "cover:ground",
       "imageAlt": "صورة شقة ZONE 9 — بجوار الجامع والخدمات",
       "whatsappText": "اهلا مهتم بشقة زون 9 المتبقي عليها 700الف"
-    },
-    {
-      "id": "zone-9-mxxmr5ne",
-      "zone": "ZONE 9",
-      "topTag": "دور خامس",
-      "title": "بجوار مسجد والخدمات وشارع رئيسي",
-      "description": "تشطيب شركة",
-      "price": "4,100,000",
-      "remaining": "550,000",
-      "installment": "23,600",
-      "paymentSchedule": "كل 3 شهور",
-      "status": "استلام فوري",
-      "bottomTag": "مالك اول",
-      "sold": false,
-      "image": "cover:typical",
-      "imageAlt": "صورة شقة ZONE 9 — بجوار مسجد والخدمات وشارع رئيسي",
-      "whatsappText": "اهلا مهتم بشقة زون 9 المتبقي عليها 550الف"
     },
     {
       "id": "zone-10-mxxmvxy2",
